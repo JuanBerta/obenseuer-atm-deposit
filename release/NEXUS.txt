@@ -1,0 +1,42 @@
+=== NAME ===
+ATM Deposit
+
+=== CATEGORY ===
+Gameplay
+
+=== SHORT DESCRIPTION (summary) ===
+Deposit money at ATMs, not only withdraw it, with no deposit fee. Uses the game's own bank screen. Made with AI assistance.
+
+=== FILE DESCRIPTION ===
+ATM Deposit 1.0.0 for BepInEx 6. Extract into the Obenseuer folder.
+
+=== CHANGELOG ===
+1.0.0
+- First release.
+
+=== FULL DESCRIPTION (BBCode) ===
+[size=5][b]ATM Deposit[/b][/size]
+[i]Put money into your account at any ATM, like at a real bank.[/i]
+
+[size=4][b]What it does[/b][/size]
+In the base game, ATMs only let you withdraw. With this mod they also take deposits, and you receive the full amount with no deposit fee.
+
+[size=4][b]Notes[/b][/size]
+[list]
+[*]Uses the game's own deposit screen. No new buttons, no settings.
+[*]Each ATM keeps its own currencies, so an ATM that only handles RM stays RM only.
+[*]Withdrawing works as before, and bank counters are unchanged.
+[*]The mod does not add anything to your save file.
+[/list]
+
+[size=4][b]Requirements[/b][/size]
+Obenseuer with BepInEx 6 (x64).
+
+[size=4][b]Installation[/b][/size]
+Extract the zip into your Obenseuer folder. The mod ends up in BepInEx\plugins\ATMDeposit\.
+
+[size=4][b]Source code[/b][/size]
+[url=https://github.com/JuanBerta/obenseuer-atm-deposit]github.com/JuanBerta/obenseuer-atm-deposit[/url]
+
+[size=4][b]Made with AI[/b][/size]
+This mod was written with the assistance of AI (Claude by Anthropic) under my direction.
